@@ -8,8 +8,7 @@ Premier Transportation & Logistics — موقع إيليت ترانس الثنا
   - العربية: `index.html` · `services.html` · `contact.html`
   - English: `en/index.html` · `en/services.html` · `en/contact.html`
 - **Contact:**
-  - Call (Egypt): `+20 127 777 1899`
-  - WhatsApp (Egypt): `+20 103 380 4624`
+  - Call & WhatsApp (Egypt): `+20 103 380 4624`
   - Email: `elitetranstourism@gmail.com`
 
 ## Local Preview
