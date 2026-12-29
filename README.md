@@ -2,7 +2,7 @@
 
 Premier Transportation & Logistics — موقع إيليت ترانس الثنائي اللغة (العربية RTL / الإنجليزية LTR).
 
-- **Live URL:** https://elite-trans.pages.dev
+- **Live URL:** https://elite-travel.online
 - **Services:** نقل سياحي (Tourism) · نقل داخلي (Internal) · مدارس (Schools) · موظفين (Employees)
 - **Pages:**
   - العربية: `index.html` · `services.html` · `contact.html`

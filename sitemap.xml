@@ -1,58 +1,115 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+        xmlns:xhtml="http://www.w3.org/1999/xhtml"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
-    <loc>https://elite-trans.pages.dev/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <loc>https://elite-travel.online/</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
-    <xhtml:link rel="alternate" hreflang="ar-EG" href="https://elite-trans.pages.dev/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://elite-trans.pages.dev/en/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://elite-trans.pages.dev/" />
+    <xhtml:link rel="alternate" hreflang="ar-EG" href="https://elite-travel.online/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://elite-travel.online/en/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elite-travel.online/" />
+    <image:image>
+      <image:loc>https://elite-travel.online/assets/images/hero-fleet.jpg</image:loc>
+      <image:title>ELITE TRANS — إيليت ترانس</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://elite-travel.online/assets/images/interior-luxury.jpg</image:loc>
+      <image:title>ELITE TRANS — إيليت ترانس</image:title>
+    </image:image>
   </url>
   <url>
-    <loc>https://elite-trans.pages.dev/en/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <loc>https://elite-travel.online/en/</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
-    <xhtml:link rel="alternate" hreflang="ar-EG" href="https://elite-trans.pages.dev/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://elite-trans.pages.dev/en/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://elite-trans.pages.dev/" />
+    <xhtml:link rel="alternate" hreflang="ar-EG" href="https://elite-travel.online/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://elite-travel.online/en/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elite-travel.online/" />
+    <image:image>
+      <image:loc>https://elite-travel.online/assets/images/hero-fleet.jpg</image:loc>
+      <image:title>ELITE TRANS — إيليت ترانس</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://elite-travel.online/assets/images/interior-luxury.jpg</image:loc>
+      <image:title>ELITE TRANS — إيليت ترانس</image:title>
+    </image:image>
   </url>
   <url>
-    <loc>https://elite-trans.pages.dev/services.html</loc>
-    <lastmod>2026-12-28</lastmod>
+    <loc>https://elite-travel.online/services</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="ar-EG" href="https://elite-trans.pages.dev/services.html" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://elite-trans.pages.dev/en/services.html" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://elite-trans.pages.dev/services.html" />
+    <xhtml:link rel="alternate" hreflang="ar-EG" href="https://elite-travel.online/services" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://elite-travel.online/en/services" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elite-travel.online/services" />
+    <image:image>
+      <image:loc>https://elite-travel.online/assets/images/service-tourism.jpg</image:loc>
+      <image:title>نقل سياحي — Tourism Transportation | ELITE TRANS</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://elite-travel.online/assets/images/service-internal.jpg</image:loc>
+      <image:title>نقل داخلي — Internal Transportation | ELITE TRANS</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://elite-travel.online/assets/images/service-schools.jpg</image:loc>
+      <image:title>نقل مدارس — School Transportation | ELITE TRANS</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://elite-travel.online/assets/images/service-employees.jpg</image:loc>
+      <image:title>نقل موظفين — Employee Transportation | ELITE TRANS</image:title>
+    </image:image>
   </url>
   <url>
-    <loc>https://elite-trans.pages.dev/en/services.html</loc>
-    <lastmod>2026-12-28</lastmod>
+    <loc>https://elite-travel.online/en/services</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="ar-EG" href="https://elite-trans.pages.dev/services.html" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://elite-trans.pages.dev/en/services.html" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://elite-trans.pages.dev/services.html" />
+    <xhtml:link rel="alternate" hreflang="ar-EG" href="https://elite-travel.online/services" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://elite-travel.online/en/services" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elite-travel.online/services" />
+    <image:image>
+      <image:loc>https://elite-travel.online/assets/images/service-tourism.jpg</image:loc>
+      <image:title>نقل سياحي — Tourism Transportation | ELITE TRANS</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://elite-travel.online/assets/images/service-internal.jpg</image:loc>
+      <image:title>نقل داخلي — Internal Transportation | ELITE TRANS</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://elite-travel.online/assets/images/service-schools.jpg</image:loc>
+      <image:title>نقل مدارس — School Transportation | ELITE TRANS</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://elite-travel.online/assets/images/service-employees.jpg</image:loc>
+      <image:title>نقل موظفين — Employee Transportation | ELITE TRANS</image:title>
+    </image:image>
   </url>
   <url>
-    <loc>https://elite-trans.pages.dev/contact.html</loc>
-    <lastmod>2026-12-28</lastmod>
+    <loc>https://elite-travel.online/contact</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="ar-EG" href="https://elite-trans.pages.dev/contact.html" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://elite-trans.pages.dev/en/contact.html" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://elite-trans.pages.dev/contact.html" />
+    <xhtml:link rel="alternate" hreflang="ar-EG" href="https://elite-travel.online/contact" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://elite-travel.online/en/contact" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elite-travel.online/contact" />
+    <image:image>
+      <image:loc>https://elite-travel.online/assets/images/og-image.jpg</image:loc>
+      <image:title>ELITE TRANS — إيليت ترانس | +20 103 380 4624</image:title>
+    </image:image>
   </url>
   <url>
-    <loc>https://elite-trans.pages.dev/en/contact.html</loc>
-    <lastmod>2026-12-28</lastmod>
+    <loc>https://elite-travel.online/en/contact</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="ar-EG" href="https://elite-trans.pages.dev/contact.html" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://elite-trans.pages.dev/en/contact.html" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://elite-trans.pages.dev/contact.html" />
+    <xhtml:link rel="alternate" hreflang="ar-EG" href="https://elite-travel.online/contact" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://elite-travel.online/en/contact" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elite-travel.online/contact" />
+    <image:image>
+      <image:loc>https://elite-travel.online/assets/images/og-image.jpg</image:loc>
+      <image:title>ELITE TRANS — إيليت ترانس | +20 103 380 4624</image:title>
+    </image:image>
   </url>
 </urlset>

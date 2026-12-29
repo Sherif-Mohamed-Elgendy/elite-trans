@@ -1,0 +1,40 @@
+# ELITE TRANS — إيليت ترانس
+
+> Premier Transportation & Logistics in Egypt | نقل سياحي، نقل داخلي، نقل مدارس، ونقل موظفين في مصر.
+
+Official website: https://elite-travel.online/
+
+## Brand Identity
+- Arabic Name: إيليت ترانس
+- English Name: ELITE TRANS
+- Tagline: PREMIER TRANSPORTATION & LOGISTICS
+- Country / Area Served: Egypt (مصر)
+- Languages: Arabic (RTL) and English (LTR)
+
+## Services
+1. Tourism Transportation (نقل سياحي) — https://elite-travel.online/services#service-tourism
+2. Internal Transportation (نقل داخلي) — https://elite-travel.online/services#service-internal
+3. School Transportation (نقل مدارس) — https://elite-travel.online/services#service-schools
+4. Employee Transportation (نقل موظفين) — https://elite-travel.online/services#service-employees
+
+## Official Contact
+- Phone & WhatsApp (Egypt): +20 103 380 4624
+  - Call: tel:+201033804624
+  - WhatsApp: https://wa.me/201033804624
+- Email: elitetranstourism@gmail.com
+
+## Canonical Pages
+
+### Arabic (ar-EG)
+- Home: https://elite-travel.online/
+- Services: https://elite-travel.online/services
+- Contact: https://elite-travel.online/contact
+
+### English (en)
+- Home: https://elite-travel.online/en/
+- Services: https://elite-travel.online/en/services
+- Contact: https://elite-travel.online/en/contact
+
+## Crawling & Discovery
+- Sitemap: https://elite-travel.online/sitemap.xml
+- Robots: https://elite-travel.online/robots.txt

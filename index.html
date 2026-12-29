@@ -7,13 +7,17 @@
   <meta name="description" content="إيليت ترانس (ELITE TRANS) — Premier Transportation & Logistics. نقل سياحي، نقل داخلي، نقل مدارس وموظفين في مصر. اتصال وواتساب: +20 103 380 4624" />
   <meta name="theme-color" content="#102B5A" />
   <meta name="color-scheme" content="light" />
-  <meta name="robots" content="index, follow" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1" />
+  <meta name="geo.region" content="EG" />
+  <meta name="geo.country" content="EG" />
+  <meta name="language" content="Arabic" />
 
   <!-- Canonical & Hreflang SEO -->
-  <link rel="canonical" href="https://elite-trans.pages.dev/" />
-  <link rel="alternate" hreflang="ar-EG" href="https://elite-trans.pages.dev/" />
-  <link rel="alternate" hreflang="en" href="https://elite-trans.pages.dev/en/" />
-  <link rel="alternate" hreflang="x-default" href="https://elite-trans.pages.dev/" />
+  <link rel="canonical" href="https://elite-travel.online/" />
+  <link rel="alternate" hreflang="ar-EG" href="https://elite-travel.online/" />
+  <link rel="alternate" hreflang="en" href="https://elite-travel.online/en/" />
+  <link rel="alternate" hreflang="x-default" href="https://elite-travel.online/" />
 
   <!-- Favicons & App Icons -->
   <link rel="icon" href="./favicon.ico" sizes="any" />
@@ -30,8 +34,8 @@
   <meta property="og:site_name" content="إيليت ترانس | ELITE TRANS" />
   <meta property="og:title" content="إيليت ترانس | ELITE TRANS — نقل سياحي، نقل داخلي، مدارس وموظفين" />
   <meta property="og:description" content="إيليت ترانس (ELITE TRANS) — Premier Transportation & Logistics. نقل سياحي، نقل داخلي، نقل مدارس وموظفين في مصر. اتصال وواتساب: +20 103 380 4624" />
-  <meta property="og:url" content="https://elite-trans.pages.dev/" />
-  <meta property="og:image" content="https://elite-trans.pages.dev/assets/images/og-image.jpg" />
+  <meta property="og:url" content="https://elite-travel.online/" />
+  <meta property="og:image" content="https://elite-travel.online/assets/images/og-image.jpg" />
   <meta property="og:image:type" content="image/jpeg" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
@@ -41,7 +45,7 @@
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="إيليت ترانس | ELITE TRANS — نقل سياحي، نقل داخلي، مدارس وموظفين" />
   <meta name="twitter:description" content="إيليت ترانس (ELITE TRANS) — Premier Transportation & Logistics. نقل سياحي، نقل داخلي، نقل مدارس وموظفين في مصر. اتصال وواتساب: +20 103 380 4624" />
-  <meta name="twitter:image" content="https://elite-trans.pages.dev/assets/images/twitter-card.jpg" />
+  <meta name="twitter:image" content="https://elite-travel.online/assets/images/twitter-card.jpg" />
 
   <link rel="preload" as="image" href="./assets/images/hero-fleet.webp" type="image/webp" />
   <!-- Typography -->
@@ -57,18 +61,48 @@
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "Organization",
+      "@type": [
+        "Organization",
+        "LocalBusiness"
+      ],
+      "@id": "https://elite-travel.online/#organization",
       "name": "إيليت ترانس — ELITE TRANS",
-      "alternateName": "ELITE TRANS",
+      "alternateName": [
+        "ELITE TRANS",
+        "إيليت ترانس"
+      ],
       "slogan": "PREMIER TRANSPORTATION & LOGISTICS",
+      "url": "https://elite-travel.online/",
       "email": "elitetranstourism@gmail.com",
       "telephone": "+201033804624",
-      "logo": "https://elite-trans.pages.dev/assets/logos/logo-horizontal-color.png",
-      "image": "https://elite-trans.pages.dev/assets/images/og-image.jpg",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://elite-travel.online/assets/logos/logo-horizontal-color.png"
+      },
+      "image": "https://elite-travel.online/assets/images/og-image.jpg",
+      "areaServed": {
+        "@type": "Country",
+        "name": "Egypt"
+      },
+      "knowsLanguage": [
+        "ar",
+        "en"
+      ],
+      "knowsAbout": [
+        "نقل سياحي",
+        "Tourism Transportation",
+        "نقل داخلي",
+        "Internal Transportation",
+        "نقل مدارس",
+        "School Transportation",
+        "نقل موظفين",
+        "Employee Transportation"
+      ],
       "contactPoint": [
         {
           "@type": "ContactPoint",
           "telephone": "+201033804624",
+          "email": "elitetranstourism@gmail.com",
           "contactType": "customer service",
           "areaServed": "EG",
           "availableLanguage": [
@@ -87,43 +121,89 @@
           ]
         }
       ],
-      "makesOffer": [
-        {
-          "@type": "Offer",
-          "itemOffered": {
-            "@type": "Service",
-            "name": "نقل سياحي"
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "خدمات إيليت ترانس",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "نقل سياحي",
+              "alternateName": "Tourism Transportation",
+              "url": "https://elite-travel.online/services#service-tourism",
+              "provider": {
+                "@id": "https://elite-travel.online/#organization"
+              },
+              "areaServed": {
+                "@type": "Country",
+                "name": "Egypt"
+              }
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "نقل داخلي",
+              "alternateName": "Internal Transportation",
+              "url": "https://elite-travel.online/services#service-internal",
+              "provider": {
+                "@id": "https://elite-travel.online/#organization"
+              },
+              "areaServed": {
+                "@type": "Country",
+                "name": "Egypt"
+              }
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "نقل مدارس",
+              "alternateName": "School Transportation",
+              "url": "https://elite-travel.online/services#service-schools",
+              "provider": {
+                "@id": "https://elite-travel.online/#organization"
+              },
+              "areaServed": {
+                "@type": "Country",
+                "name": "Egypt"
+              }
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "نقل موظفين",
+              "alternateName": "Employee Transportation",
+              "url": "https://elite-travel.online/services#service-employees",
+              "provider": {
+                "@id": "https://elite-travel.online/#organization"
+              },
+              "areaServed": {
+                "@type": "Country",
+                "name": "Egypt"
+              }
+            }
           }
-        },
-        {
-          "@type": "Offer",
-          "itemOffered": {
-            "@type": "Service",
-            "name": "نقل داخلي"
-          }
-        },
-        {
-          "@type": "Offer",
-          "itemOffered": {
-            "@type": "Service",
-            "name": "نقل مدارس"
-          }
-        },
-        {
-          "@type": "Offer",
-          "itemOffered": {
-            "@type": "Service",
-            "name": "نقل موظفين"
-          }
-        }
-      ],
-      "url": "https://elite-trans.pages.dev/"
+        ]
+      }
     },
     {
       "@type": "WebSite",
+      "@id": "https://elite-travel.online/#website",
       "name": "إيليت ترانس | ELITE TRANS",
-      "inLanguage": "ar-EG",
-      "url": "https://elite-trans.pages.dev/"
+      "url": "https://elite-travel.online/",
+      "inLanguage": [
+        "ar-EG",
+        "en"
+      ],
+      "publisher": {
+        "@id": "https://elite-travel.online/#organization"
+      }
     }
   ]
 }
@@ -140,18 +220,18 @@
   <!-- ==================== Header (Centered 3-Page Navbar + AR/EN Toggle) ==================== -->
   <header class="site-header" id="siteHeader">
     <div class="container header-inner">
-      <a href="./index.html" class="brand-link" aria-label="إيليت ترانس — الرئيسية">
+      <a href="./" class="brand-link" aria-label="إيليت ترانس — الرئيسية">
         <img src="./assets/logos/logo-horizontal-color.png" alt="ELITE TRANS — إيليت ترانس" width="196" height="44" />
       </a>
 
       <nav class="main-nav" aria-label="التنقل الرئيسي">
-        <a href="./index.html" aria-current="page">الرئيسية</a>
-        <a href="./services.html">الخدمات</a>
-        <a href="./contact.html">تواصل معنا</a>
+        <a href="./" aria-current="page">الرئيسية</a>
+        <a href="./services">الخدمات</a>
+        <a href="./contact">تواصل معنا</a>
       </nav>
 
       <div class="header-end">
-        <a href="./en/index.html" class="lang-switch" hreflang="en" aria-label="Switch to English">
+        <a href="./en/" class="lang-switch" hreflang="en" aria-label="Switch to English">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>
           <span>EN</span>
         </a>
@@ -174,9 +254,9 @@
           </button>
         </div>
         <nav class="mobile-drawer__links" aria-label="التنقل الرئيسي">
-          <a href="./index.html" aria-current="page"><span>الرئيسية</span><span class="num">01</span></a>
-          <a href="./services.html"><span>الخدمات</span><span class="num">02</span></a>
-          <a href="./contact.html"><span>تواصل معنا</span><span class="num">03</span></a>
+          <a href="./" aria-current="page"><span>الرئيسية</span><span class="num">01</span></a>
+          <a href="./services"><span>الخدمات</span><span class="num">02</span></a>
+          <a href="./contact"><span>تواصل معنا</span><span class="num">03</span></a>
         </nav>
       </div>
       <div class="mobile-drawer__foot">
@@ -257,28 +337,28 @@
     <!-- ==================== Services Quick Index Strip ==================== -->
     <nav class="services-strip" aria-label="الخدمات">
       <div class="container services-strip__grid">
-        <a href="./services.html#service-tourism" class="strip-item">
+        <a href="./services#service-tourism" class="strip-item">
           <div class="strip-item__left">
             <span class="strip-item__num">01</span>
             <span class="strip-item__label">نقل سياحي</span>
           </div>
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5m6 6-6-6 6-6"/></svg>
         </a>
-        <a href="./services.html#service-internal" class="strip-item">
+        <a href="./services#service-internal" class="strip-item">
           <div class="strip-item__left">
             <span class="strip-item__num">02</span>
             <span class="strip-item__label">نقل داخلي</span>
           </div>
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5m6 6-6-6 6-6"/></svg>
         </a>
-        <a href="./services.html#service-schools" class="strip-item">
+        <a href="./services#service-schools" class="strip-item">
           <div class="strip-item__left">
             <span class="strip-item__num">03</span>
             <span class="strip-item__label">نقل مدارس</span>
           </div>
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5m6 6-6-6 6-6"/></svg>
         </a>
-        <a href="./services.html#service-employees" class="strip-item">
+        <a href="./services#service-employees" class="strip-item">
           <div class="strip-item__left">
             <span class="strip-item__num">04</span>
             <span class="strip-item__label">نقل موظفين</span>
@@ -300,7 +380,7 @@
         </div>
 
         <div class="services-grid">
-          <a href="./services.html#service-tourism" class="service-card" data-reveal data-reveal-delay="1">
+          <a href="./services#service-tourism" class="service-card" data-reveal data-reveal-delay="1">
             <div class="service-card__media">
               <picture>
                 <source srcset="./assets/images/service-tourism.webp" type="image/webp" />
@@ -317,7 +397,7 @@
               <span class="service-card__arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5m6 6-6-6 6-6"/></svg></span>
             </div>
           </a>
-          <a href="./services.html#service-internal" class="service-card" data-reveal data-reveal-delay="2">
+          <a href="./services#service-internal" class="service-card" data-reveal data-reveal-delay="2">
             <div class="service-card__media">
               <picture>
                 <source srcset="./assets/images/service-internal.webp" type="image/webp" />
@@ -334,7 +414,7 @@
               <span class="service-card__arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5m6 6-6-6 6-6"/></svg></span>
             </div>
           </a>
-          <a href="./services.html#service-schools" class="service-card" data-reveal data-reveal-delay="1">
+          <a href="./services#service-schools" class="service-card" data-reveal data-reveal-delay="1">
             <div class="service-card__media">
               <picture>
                 <source srcset="./assets/images/service-schools.webp" type="image/webp" />
@@ -351,7 +431,7 @@
               <span class="service-card__arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5m6 6-6-6 6-6"/></svg></span>
             </div>
           </a>
-          <a href="./services.html#service-employees" class="service-card" data-reveal data-reveal-delay="2">
+          <a href="./services#service-employees" class="service-card" data-reveal data-reveal-delay="2">
             <div class="service-card__media">
               <picture>
                 <source srcset="./assets/images/service-employees.webp" type="image/webp" />
@@ -371,7 +451,7 @@
         </div>
 
         <div class="services-more-wrap" data-reveal>
-          <a href="./services.html" class="btn btn--outline">
+          <a href="./services" class="btn btn--outline">
             <span>عرض صفحة الخدمات</span>
           </a>
         </div>
@@ -411,10 +491,10 @@
         <div>
           <h3 class="footer-heading">الخدمات</h3>
           <ul class="footer-list">
-            <li><a href="./services.html#service-tourism">نقل سياحي</a></li>
-            <li><a href="./services.html#service-internal">نقل داخلي</a></li>
-            <li><a href="./services.html#service-schools">نقل مدارس</a></li>
-            <li><a href="./services.html#service-employees">نقل موظفين</a></li>
+            <li><a href="./services#service-tourism">نقل سياحي</a></li>
+            <li><a href="./services#service-internal">نقل داخلي</a></li>
+            <li><a href="./services#service-schools">نقل مدارس</a></li>
+            <li><a href="./services#service-employees">نقل موظفين</a></li>
           </ul>
         </div>
 
